@@ -1,1 +1,2 @@
-Welcome to the craft-language-redirector wiki!
+* [Language matches](https://github.com/pierrestoffe/craft-language-redirector/wiki/Language-matches)
+* [Troubleshooting](https://github.com/pierrestoffe/craft-language-redirector/wiki/Troubleshooting)
