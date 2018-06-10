@@ -1,2 +1,2 @@
-* [Language matches](https://github.com/pierrestoffe/craft-language-redirector/wiki/Language-matches)
+* [How language matches work](https://github.com/pierrestoffe/craft-language-redirector/wiki/Language-matches)
 * [Troubleshooting](https://github.com/pierrestoffe/craft-language-redirector/wiki/Troubleshooting)
