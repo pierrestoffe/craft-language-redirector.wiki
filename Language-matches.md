@@ -34,4 +34,4 @@ With this in mind:
    * the visitor's "lang" session key is set to "fr" (this value would have been set when the plugin triggered a redirection earlier)
    * the "lang" URL query parameter is set to "fr"
 
-Check out the [Troubleshooting section](https://github.com/pierrestoffe/craft-language-redirector/wiki/Troubleshooting) should you encounter any unexpected behaviour.
+Should you encounter any unexpected behaviour, check out the [Troubleshooting section](https://github.com/pierrestoffe/craft-language-redirector/wiki/Troubleshooting).
