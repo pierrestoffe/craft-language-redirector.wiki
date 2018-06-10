@@ -2,17 +2,6 @@
 
 Languages matches are made between the array of languages you define in the `language-redirector.php` configuration file (referred to as _config languages_ here under) and the list of languages set in the visitor's browser preferences (referred to as _browser languages_ here under). The way the matches are made should feel quite natural but here are a few examples, just for clarity's sake.
 
-## If nothing happens
-If nothing happens after you installed the plugin from the Plugin Store, check if:
-* the plugin is activated
-* you defined the `languages` array in the configuration file
-* the `languages` array keys are valid IETF language tags
-
-Besides these frequent oversights the plugin also won't trigger any redirect if:
-* no explicit nor implicit match can be made between the _config languages_ and the _browser languages_
-* the Entry in the target language either doesn't exist or is disabled
-
-## How matches are made
 The examples below make the assumption that the `config languages` are defined as follows
 ```
 'languages' => [
