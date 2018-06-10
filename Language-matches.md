@@ -1,5 +1,3 @@
-# Language matches
-
 Languages matches are made between the array of languages you define in the `language-redirector.php` configuration file (referred to as _config languages_ here under) and the list of languages set in the visitor's browser preferences (referred to as _browser languages_ here under). The way the matches are made should feel quite natural but here are a few examples, just for clarity's sake.
 
 The examples below make the assumption that the `config languages` are defined as follows
