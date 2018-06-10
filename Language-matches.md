@@ -33,3 +33,5 @@ With this in mind:
    * the _browser languages_ array contains a "fr" country-based code (eg. "fr-be") **and** at least one "en" country-based code (eg. "en-ca") except for "en-us" **and** the "fr" country-based code has a lower index than any "en" country-based code in the _browser languages_ array
    * the visitor's "lang" session key is set to "fr" (this value would have been set when the plugin triggered a redirection earlier)
    * the "lang" URL query parameter is set to "fr"
+
+Check out the [Troubleshooting section](https://github.com/pierrestoffe/craft-language-redirector/wiki/Troubleshooting) should you encounter any unexpected behaviour.
