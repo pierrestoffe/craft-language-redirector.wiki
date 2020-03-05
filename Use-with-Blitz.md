@@ -12,6 +12,7 @@ Event::on(
         $languageRedirectorService = new LanguageRedirectorService();
         $languageRedirectorService->canRedirectVisitor();
     }
-);```
+);
+```
 
 This solution works with v1.3.2 of Language Redirector and above.
