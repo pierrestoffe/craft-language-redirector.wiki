@@ -15,4 +15,6 @@ Event::on(
 );
 ```
 
-This solution works with v1.3.2 of Language Redirector and above.
+Two notes:
+1. This solution works with v1.3.2 of Language Redirector and above
+2. This solution will not work if you have enabled [server rewrites](https://putyourlightson.com/plugins/blitz#server-rewrites), since the page would be returned before PHP can even jump in
