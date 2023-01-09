@@ -2,9 +2,9 @@ If you are using [Blitz](https://github.com/putyourlightson/craft-blitz) (or a s
 
 As a solution we can listen to the `EVENT_BEFORE_GET_RESPONSE` Blitz event that gets triggered before Blitz returns a cached page, and hook Language Redirector there. See the code example below that you can add to your business logic.
 
-```use pierrestoffe\languageredirector\services\LanguageRedirectorService;
-use putyourlightson\blitz\services\CacheRequestService;
+```
 use pierrestoffe\languageredirector\services\LanguageRedirectorService;
+use putyourlightson\blitz\services\CacheRequestService;
 
 Event::on(
     CacheRequestService::class,
