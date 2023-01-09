@@ -4,6 +4,7 @@ As a solution we can listen to the `EVENT_BEFORE_GET_RESPONSE` Blitz event that 
 
 ```use pierrestoffe\languageredirector\services\LanguageRedirectorService;
 use putyourlightson\blitz\services\CacheRequestService;
+use pierrestoffe\languageredirector\services\LanguageRedirectorService;
 
 Event::on(
     CacheRequestService::class,
