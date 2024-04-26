@@ -1,4 +1,4 @@
-Adding a language switcher to your website becomes way easier with this plugin. As the craft.languageRedirector.getLanguageOptions() function returns the URLs of the currently-visited element in all the languages defined in the config file, your language switcher could look like this:
+Adding a language switcher to your website becomes way easier with this plugin. As the `craft.languageRedirector.getLanguageOptions()` function returns the URLs of the currently-visited element in all the languages defined in the config file, your language switcher could look like this:
 
 ```
 {% set allLanguages = craft.languageRedirector.getLanguageOptions() %}
