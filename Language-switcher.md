@@ -1,7 +1,7 @@
-Adding a language switcher to your website becomes way easier with this plugin. As the craft.languageSwitcher.getUrls() function returns the URLs of the currently-visited element in all the languages defined in the config file, your language switcher could look like this:
+Adding a language switcher to your website becomes way easier with this plugin. As the craft.languageRedirector.getLanguageOptions() function returns the URLs of the currently-visited element in all the languages defined in the config file, your language switcher could look like this:
 
 ```
-{% set allLanguages = craft.languageSwitcher.getUrls() %}
+{% set allLanguages = craft.languageRedirector.getLanguageOptions() %}
 
 <ul>
     {% for item in allLanguages %}
@@ -17,7 +17,7 @@ Adding a language switcher to your website becomes way easier with this plugin. 
 ```
 
 ### Custom routes
-Custom routes make it impossible for `craft.languageSwitcher.getUrls()` to fetch the URL of the page in other languages automatically. Instead, you'll want to manually send the list of URLs per language to `craft.languageSwitcher.getUrls()`.
+Custom routes make it impossible for `craft.languageRedirector.getLanguageOptions()` to fetch the URL of the page in other languages automatically. Instead, you'll want to manually send the list of URLs per language to `craft.languageRedirector.getLanguageOptions()`.
 
 **In your route-based template:**
 ```
@@ -30,5 +30,5 @@ Custom routes make it impossible for `craft.languageSwitcher.getUrls()` to fetch
 
 **Where you call the language switcher:**
 ```
-{% set allLanguages = craft.languageSwitcher.getUrls(languageSwitcherUrls ?? null) %}
+{% set allLanguages = craft.languageRedirector.getLanguageOptions(languageSwitcherUrls ?? null) %}
 ```
